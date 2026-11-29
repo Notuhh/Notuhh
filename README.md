@@ -28,12 +28,13 @@ My primary interests are network infrastructure, cybersecurity, and system admin
 
 ## Projects
 
-### Secure Enterprise Network Infrastructure
+### [Secure Enterprise Network Infrastructure](https://github.com/Notuhh/secure-enterprise-network)
 *In development*
 
 Design and implementation of a simulated enterprise network incorporating network segmentation, infrastructure hardening, risk management, and NIST security control alignment.
 
-### Networking Labs
+### [Networking Labs](https://github.com/Notuhh/networking-labs)
 *In development*
 
 Practical exercises focused on network configuration, implementation, and troubleshooting.
+
